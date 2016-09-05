@@ -1,0 +1,1 @@
+&copy; 1996-2017 infinite cycle design std:ios
